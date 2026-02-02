@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/GCodeApp">
+    <file alias="qmldir">D:/QtProjects/String-Reverse/build/GCodeApp/qmldir</file>
+  </qresource>
+</RCC>
+

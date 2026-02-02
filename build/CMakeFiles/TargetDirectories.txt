@@ -1,0 +1,5 @@
+D:/QtProjects/String-Reverse/build/CMakeFiles/GCodeVisualizer.dir
+D:/QtProjects/String-Reverse/build/CMakeFiles/edit_cache.dir
+D:/QtProjects/String-Reverse/build/CMakeFiles/rebuild_cache.dir
+D:/QtProjects/String-Reverse/build/CMakeFiles/GCodeVisualizer_autogen_timestamp_deps.dir
+D:/QtProjects/String-Reverse/build/CMakeFiles/GCodeVisualizer_autogen.dir

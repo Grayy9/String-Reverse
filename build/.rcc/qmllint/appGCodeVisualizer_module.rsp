@@ -1,0 +1,10 @@
+-I
+D:/QtProjects/String-Reverse/build
+-I
+D:/Qt/6.10.1/mingw_64/qml
+--resource
+D:/QtProjects/String-Reverse/build/.qt/rcc/qmake_GCodeApp.qrc
+--resource
+D:/QtProjects/String-Reverse/build/.qt/rcc/appGCodeVisualizer_raw_qml_0.qrc
+--module
+GCodeApp

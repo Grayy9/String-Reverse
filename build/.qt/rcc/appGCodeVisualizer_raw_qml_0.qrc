@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/GCodeApp/">
+    <file alias="main.qml">D:/QtProjects/String-Reverse/main.qml</file>
+    <file alias="WorkpieceView.qml">D:/QtProjects/String-Reverse/WorkpieceView.qml</file>
+  </qresource>
+</RCC>
+

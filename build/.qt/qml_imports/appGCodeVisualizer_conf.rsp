@@ -1,0 +1,14 @@
+-rootPath
+D:/QtProjects/String-Reverse
+-cmake-output
+-output-file
+D:/QtProjects/String-Reverse/build/.qt/qml_imports/appGCodeVisualizer_conf.cmake
+-importPath
+D:/QtProjects/String-Reverse/build/GCodeApp
+-importPath
+D:/QtProjects/String-Reverse/build
+-importPath
+D:/Qt/6.10.1/mingw_64/qml
+-qrcFiles
+D:/QtProjects/String-Reverse/build/.qt/rcc/qmake_GCodeApp.qrc
+D:/QtProjects/String-Reverse/build/.qt/rcc/appGCodeVisualizer_raw_qml_0.qrc

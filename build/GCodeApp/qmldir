@@ -1,0 +1,6 @@
+module GCodeApp
+typeinfo appGCodeVisualizer.qmltypes
+prefer :/GCodeApp/
+WorkpieceView 1.0 WorkpieceView.qml
+depends QtQuick
+

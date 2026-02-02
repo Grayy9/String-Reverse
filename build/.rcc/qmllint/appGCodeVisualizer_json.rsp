@@ -1,0 +1,13 @@
+--bare
+-I
+D:/QtProjects/String-Reverse/build
+-I
+D:/Qt/6.10.1/mingw_64/qml
+--resource
+D:/QtProjects/String-Reverse/build/.qt/rcc/qmake_GCodeApp.qrc
+--resource
+D:/QtProjects/String-Reverse/build/.qt/rcc/appGCodeVisualizer_raw_qml_0.qrc
+D:/QtProjects/String-Reverse/main.qml
+D:/QtProjects/String-Reverse/WorkpieceView.qml
+--json
+D:/QtProjects/String-Reverse/build/appGCodeVisualizer_qmllint.json
