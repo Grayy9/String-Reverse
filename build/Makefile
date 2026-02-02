@@ -154,30 +154,6 @@ GCodeVisualizer_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer_autogen.dir\build.make CMakeFiles/GCodeVisualizer_autogen.dir/build
 .PHONY : GCodeVisualizer_autogen/fast
 
-GCodeLoader.obj: GCodeLoader.cpp.obj
-.PHONY : GCodeLoader.obj
-
-# target to build an object file
-GCodeLoader.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj
-.PHONY : GCodeLoader.cpp.obj
-
-GCodeLoader.i: GCodeLoader.cpp.i
-.PHONY : GCodeLoader.i
-
-# target to preprocess a source file
-GCodeLoader.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.i
-.PHONY : GCodeLoader.cpp.i
-
-GCodeLoader.s: GCodeLoader.cpp.s
-.PHONY : GCodeLoader.s
-
-# target to generate assembly for a file
-GCodeLoader.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.s
-.PHONY : GCodeLoader.cpp.s
-
 GCodeVisualizer_autogen/mocs_compilation.obj: GCodeVisualizer_autogen/mocs_compilation.cpp.obj
 .PHONY : GCodeVisualizer_autogen/mocs_compilation.obj
 
@@ -202,101 +178,125 @@ GCodeVisualizer_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/GCodeVisualizer_autogen/mocs_compilation.cpp.s
 .PHONY : GCodeVisualizer_autogen/mocs_compilation.cpp.s
 
-MainWindow.obj: MainWindow.cpp.obj
-.PHONY : MainWindow.obj
+src/GCodeLoader.obj: src/GCodeLoader.cpp.obj
+.PHONY : src/GCodeLoader.obj
 
 # target to build an object file
-MainWindow.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj
-.PHONY : MainWindow.cpp.obj
+src/GCodeLoader.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj
+.PHONY : src/GCodeLoader.cpp.obj
 
-MainWindow.i: MainWindow.cpp.i
-.PHONY : MainWindow.i
+src/GCodeLoader.i: src/GCodeLoader.cpp.i
+.PHONY : src/GCodeLoader.i
 
 # target to preprocess a source file
-MainWindow.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.i
-.PHONY : MainWindow.cpp.i
+src/GCodeLoader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.i
+.PHONY : src/GCodeLoader.cpp.i
 
-MainWindow.s: MainWindow.cpp.s
-.PHONY : MainWindow.s
+src/GCodeLoader.s: src/GCodeLoader.cpp.s
+.PHONY : src/GCodeLoader.s
 
 # target to generate assembly for a file
-MainWindow.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.s
-.PHONY : MainWindow.cpp.s
+src/GCodeLoader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.s
+.PHONY : src/GCodeLoader.cpp.s
 
-OGLWidget.obj: OGLWidget.cpp.obj
-.PHONY : OGLWidget.obj
+src/MainWindow.obj: src/MainWindow.cpp.obj
+.PHONY : src/MainWindow.obj
 
 # target to build an object file
-OGLWidget.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj
-.PHONY : OGLWidget.cpp.obj
+src/MainWindow.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj
+.PHONY : src/MainWindow.cpp.obj
 
-OGLWidget.i: OGLWidget.cpp.i
-.PHONY : OGLWidget.i
+src/MainWindow.i: src/MainWindow.cpp.i
+.PHONY : src/MainWindow.i
 
 # target to preprocess a source file
-OGLWidget.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.i
-.PHONY : OGLWidget.cpp.i
+src/MainWindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.i
+.PHONY : src/MainWindow.cpp.i
 
-OGLWidget.s: OGLWidget.cpp.s
-.PHONY : OGLWidget.s
+src/MainWindow.s: src/MainWindow.cpp.s
+.PHONY : src/MainWindow.s
 
 # target to generate assembly for a file
-OGLWidget.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.s
-.PHONY : OGLWidget.cpp.s
+src/MainWindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.s
+.PHONY : src/MainWindow.cpp.s
 
-WorkpieceCalculator.obj: WorkpieceCalculator.cpp.obj
-.PHONY : WorkpieceCalculator.obj
+src/OGLWidget.obj: src/OGLWidget.cpp.obj
+.PHONY : src/OGLWidget.obj
 
 # target to build an object file
-WorkpieceCalculator.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj
-.PHONY : WorkpieceCalculator.cpp.obj
+src/OGLWidget.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj
+.PHONY : src/OGLWidget.cpp.obj
 
-WorkpieceCalculator.i: WorkpieceCalculator.cpp.i
-.PHONY : WorkpieceCalculator.i
+src/OGLWidget.i: src/OGLWidget.cpp.i
+.PHONY : src/OGLWidget.i
 
 # target to preprocess a source file
-WorkpieceCalculator.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.i
-.PHONY : WorkpieceCalculator.cpp.i
+src/OGLWidget.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.i
+.PHONY : src/OGLWidget.cpp.i
 
-WorkpieceCalculator.s: WorkpieceCalculator.cpp.s
-.PHONY : WorkpieceCalculator.s
+src/OGLWidget.s: src/OGLWidget.cpp.s
+.PHONY : src/OGLWidget.s
 
 # target to generate assembly for a file
-WorkpieceCalculator.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.s
-.PHONY : WorkpieceCalculator.cpp.s
+src/OGLWidget.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.s
+.PHONY : src/OGLWidget.cpp.s
 
-main.obj: main.cpp.obj
-.PHONY : main.obj
+src/WorkpieceCalculator.obj: src/WorkpieceCalculator.cpp.obj
+.PHONY : src/WorkpieceCalculator.obj
 
 # target to build an object file
-main.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/main.cpp.obj
-.PHONY : main.cpp.obj
+src/WorkpieceCalculator.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj
+.PHONY : src/WorkpieceCalculator.cpp.obj
 
-main.i: main.cpp.i
-.PHONY : main.i
+src/WorkpieceCalculator.i: src/WorkpieceCalculator.cpp.i
+.PHONY : src/WorkpieceCalculator.i
 
 # target to preprocess a source file
-main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/main.cpp.i
-.PHONY : main.cpp.i
+src/WorkpieceCalculator.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.i
+.PHONY : src/WorkpieceCalculator.cpp.i
 
-main.s: main.cpp.s
-.PHONY : main.s
+src/WorkpieceCalculator.s: src/WorkpieceCalculator.cpp.s
+.PHONY : src/WorkpieceCalculator.s
 
 # target to generate assembly for a file
-main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/main.cpp.s
-.PHONY : main.cpp.s
+src/WorkpieceCalculator.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.s
+.PHONY : src/WorkpieceCalculator.cpp.s
+
+src/main.obj: src/main.cpp.obj
+.PHONY : src/main.obj
+
+# target to build an object file
+src/main.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj
+.PHONY : src/main.cpp.obj
+
+src/main.i: src/main.cpp.i
+.PHONY : src/main.i
+
+# target to preprocess a source file
+src/main.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/main.cpp.i
+.PHONY : src/main.cpp.i
+
+src/main.s: src/main.cpp.s
+.PHONY : src/main.s
+
+# target to generate assembly for a file
+src/main.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\GCodeVisualizer.dir\build.make CMakeFiles/GCodeVisualizer.dir/src/main.cpp.s
+.PHONY : src/main.cpp.s
 
 # Help Target
 help:
@@ -309,24 +309,24 @@ help:
 	@echo ... GCodeVisualizer_autogen
 	@echo ... GCodeVisualizer_autogen_timestamp_deps
 	@echo ... GCodeVisualizer
-	@echo ... GCodeLoader.obj
-	@echo ... GCodeLoader.i
-	@echo ... GCodeLoader.s
 	@echo ... GCodeVisualizer_autogen/mocs_compilation.obj
 	@echo ... GCodeVisualizer_autogen/mocs_compilation.i
 	@echo ... GCodeVisualizer_autogen/mocs_compilation.s
-	@echo ... MainWindow.obj
-	@echo ... MainWindow.i
-	@echo ... MainWindow.s
-	@echo ... OGLWidget.obj
-	@echo ... OGLWidget.i
-	@echo ... OGLWidget.s
-	@echo ... WorkpieceCalculator.obj
-	@echo ... WorkpieceCalculator.i
-	@echo ... WorkpieceCalculator.s
-	@echo ... main.obj
-	@echo ... main.i
-	@echo ... main.s
+	@echo ... src/GCodeLoader.obj
+	@echo ... src/GCodeLoader.i
+	@echo ... src/GCodeLoader.s
+	@echo ... src/MainWindow.obj
+	@echo ... src/MainWindow.i
+	@echo ... src/MainWindow.s
+	@echo ... src/OGLWidget.obj
+	@echo ... src/OGLWidget.i
+	@echo ... src/OGLWidget.s
+	@echo ... src/WorkpieceCalculator.obj
+	@echo ... src/WorkpieceCalculator.i
+	@echo ... src/WorkpieceCalculator.s
+	@echo ... src/main.obj
+	@echo ... src/main.i
+	@echo ... src/main.s
 .PHONY : help
 
 

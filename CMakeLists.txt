@@ -9,16 +9,23 @@ set(CMAKE_AUTORCC ON)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+include_directories(include)
+
 find_package(Qt6 COMPONENTS Core Gui Widgets OpenGLWidgets REQUIRED)
 find_package(OpenGL REQUIRED)
 
 add_executable(GCodeVisualizer
-    main.cpp
-    MainWindow.cpp MainWindow.h
-    GCodeLoader.cpp GCodeLoader.h
-    WorkpieceCalculator.cpp WorkpieceCalculator.h
-    OGLWidget.cpp OGLWidget.h
-    GCodeStructs.h
+    src/main.cpp
+    src/MainWindow.cpp
+    src/GCodeLoader.cpp
+    src/WorkpieceCalculator.cpp
+    src/OGLWidget.cpp
+    
+    include/MainWindow.h
+    include/GCodeLoader.h
+    include/WorkpieceCalculator.h
+    include/OGLWidget.h
+    include/GCodeStructs.h
 )
 
 target_link_libraries(GCodeVisualizer PRIVATE

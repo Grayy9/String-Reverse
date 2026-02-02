@@ -9,12 +9,12 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "GCodeVisualizer_autogen/timestamp" "custom" "GCodeVisualizer_autogen/deps"
-  "D:/QtProjects/String-Reverse/GCodeLoader.cpp" "CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj.d"
   "D:/QtProjects/String-Reverse/build/GCodeVisualizer_autogen/mocs_compilation.cpp" "CMakeFiles/GCodeVisualizer.dir/GCodeVisualizer_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/GCodeVisualizer_autogen/mocs_compilation.cpp.obj.d"
-  "D:/QtProjects/String-Reverse/MainWindow.cpp" "CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj.d"
-  "D:/QtProjects/String-Reverse/OGLWidget.cpp" "CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj.d"
-  "D:/QtProjects/String-Reverse/WorkpieceCalculator.cpp" "CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj.d"
-  "D:/QtProjects/String-Reverse/main.cpp" "CMakeFiles/GCodeVisualizer.dir/main.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/main.cpp.obj.d"
+  "D:/QtProjects/String-Reverse/src/GCodeLoader.cpp" "CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj.d"
+  "D:/QtProjects/String-Reverse/src/MainWindow.cpp" "CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj.d"
+  "D:/QtProjects/String-Reverse/src/OGLWidget.cpp" "CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj.d"
+  "D:/QtProjects/String-Reverse/src/WorkpieceCalculator.cpp" "CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj.d"
+  "D:/QtProjects/String-Reverse/src/main.cpp" "CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj" "gcc" "CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

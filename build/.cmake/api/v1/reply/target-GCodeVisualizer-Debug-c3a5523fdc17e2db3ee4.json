@@ -17,7 +17,8 @@
 			"target_link_libraries",
 			"set_target_properties",
 			"include",
-			"find_package"
+			"find_package",
+			"include_directories"
 		],
 		"files" : 
 		[
@@ -38,19 +39,19 @@
 			{
 				"command" : 0,
 				"file" : 0,
-				"line" : 15,
+				"line" : 17,
 				"parent" : 0
 			},
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 24,
+				"line" : 31,
 				"parent" : 0
 			},
 			{
 				"command" : 4,
 				"file" : 0,
-				"line" : 12,
+				"line" : 14,
 				"parent" : 0
 			},
 			{
@@ -134,6 +135,12 @@
 				"file" : 6,
 				"line" : 61,
 				"parent" : 18
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 12,
+				"parent" : 0
 			}
 		]
 	},
@@ -210,6 +217,10 @@
 					"path" : "D:/QtProjects/String-Reverse/build/GCodeVisualizer_autogen/include"
 				},
 				{
+					"backtrace" : 20,
+					"path" : "D:/QtProjects/String-Reverse/include"
+				},
+				{
 					"backtrace" : 2,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.10.1/mingw_64/include/QtCore"
@@ -260,20 +271,20 @@
 				0,
 				1,
 				2,
+				3,
 				4,
-				6,
-				8
+				5
 			]
 		}
 	],
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 0,
-			"id" : "GCodeVisualizer_autogen::@6890427a1f51a3e7e1df"
+			"id" : "GCodeVisualizer_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "GCodeVisualizer_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+			"backtrace" : 0,
+			"id" : "GCodeVisualizer_autogen::@6890427a1f51a3e7e1df"
 		}
 	],
 	"id" : "GCodeVisualizer::@6890427a1f51a3e7e1df",
@@ -372,18 +383,18 @@
 				0,
 				1,
 				2,
+				3,
 				4,
-				6,
-				8
+				5
 			]
 		},
 		{
 			"name" : "Header Files",
 			"sourceIndexes" : 
 			[
-				3,
-				5,
+				6,
 				7,
+				8,
 				9,
 				10
 			]
@@ -415,56 +426,56 @@
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "main.cpp",
+			"path" : "src/main.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "MainWindow.cpp",
+			"path" : "src/MainWindow.cpp",
 			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"path" : "MainWindow.h",
-			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "GCodeLoader.cpp",
+			"path" : "src/GCodeLoader.cpp",
 			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"path" : "GCodeLoader.h",
-			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "WorkpieceCalculator.cpp",
+			"path" : "src/WorkpieceCalculator.cpp",
 			"sourceGroupIndex" : 0
-		},
-		{
-			"backtrace" : 1,
-			"path" : "WorkpieceCalculator.h",
-			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
-			"path" : "OGLWidget.cpp",
+			"path" : "src/OGLWidget.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 1,
-			"path" : "OGLWidget.h",
+			"path" : "include/MainWindow.h",
 			"sourceGroupIndex" : 1
 		},
 		{
 			"backtrace" : 1,
-			"path" : "GCodeStructs.h",
+			"path" : "include/GCodeLoader.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "include/WorkpieceCalculator.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "include/OGLWidget.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 1,
+			"path" : "include/GCodeStructs.h",
 			"sourceGroupIndex" : 1
 		},
 		{

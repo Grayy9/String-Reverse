@@ -90,99 +90,99 @@ CMakeFiles/GCodeVisualizer.dir/GCodeVisualizer_autogen/mocs_compilation.cpp.s: c
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/GCodeVisualizer_autogen/mocs_compilation.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\build\GCodeVisualizer_autogen\mocs_compilation.cpp -o CMakeFiles\GCodeVisualizer.dir\GCodeVisualizer_autogen\mocs_compilation.cpp.s
 
-CMakeFiles/GCodeVisualizer.dir/main.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
-CMakeFiles/GCodeVisualizer.dir/main.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
-CMakeFiles/GCodeVisualizer.dir/main.cpp.obj: D:/QtProjects/String-Reverse/main.cpp
-CMakeFiles/GCodeVisualizer.dir/main.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/GCodeVisualizer.dir/main.cpp.obj"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/main.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\main.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\main.cpp.obj -c D:\QtProjects\String-Reverse\main.cpp
+CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
+CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
+CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj: D:/QtProjects/String-Reverse/src/main.cpp
+CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\src\main.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\src\main.cpp.obj -c D:\QtProjects\String-Reverse\src\main.cpp
 
-CMakeFiles/GCodeVisualizer.dir/main.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/main.cpp.i"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\main.cpp > CMakeFiles\GCodeVisualizer.dir\main.cpp.i
+CMakeFiles/GCodeVisualizer.dir/src/main.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/src/main.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\src\main.cpp > CMakeFiles\GCodeVisualizer.dir\src\main.cpp.i
 
-CMakeFiles/GCodeVisualizer.dir/main.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/main.cpp.s"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\main.cpp -o CMakeFiles\GCodeVisualizer.dir\main.cpp.s
+CMakeFiles/GCodeVisualizer.dir/src/main.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/src/main.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\src\main.cpp -o CMakeFiles\GCodeVisualizer.dir\src\main.cpp.s
 
-CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
-CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
-CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj: D:/QtProjects/String-Reverse/MainWindow.cpp
-CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\MainWindow.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\MainWindow.cpp.obj -c D:\QtProjects\String-Reverse\MainWindow.cpp
+CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
+CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
+CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj: D:/QtProjects/String-Reverse/src/MainWindow.cpp
+CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\src\MainWindow.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\src\MainWindow.cpp.obj -c D:\QtProjects\String-Reverse\src\MainWindow.cpp
 
-CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.i"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\MainWindow.cpp > CMakeFiles\GCodeVisualizer.dir\MainWindow.cpp.i
+CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\src\MainWindow.cpp > CMakeFiles\GCodeVisualizer.dir\src\MainWindow.cpp.i
 
-CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.s"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\MainWindow.cpp -o CMakeFiles\GCodeVisualizer.dir\MainWindow.cpp.s
+CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\src\MainWindow.cpp -o CMakeFiles\GCodeVisualizer.dir\src\MainWindow.cpp.s
 
-CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
-CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
-CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj: D:/QtProjects/String-Reverse/GCodeLoader.cpp
-CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\GCodeLoader.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\GCodeLoader.cpp.obj -c D:\QtProjects\String-Reverse\GCodeLoader.cpp
+CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
+CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
+CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj: D:/QtProjects/String-Reverse/src/GCodeLoader.cpp
+CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\src\GCodeLoader.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\src\GCodeLoader.cpp.obj -c D:\QtProjects\String-Reverse\src\GCodeLoader.cpp
 
-CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.i"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\GCodeLoader.cpp > CMakeFiles\GCodeVisualizer.dir\GCodeLoader.cpp.i
+CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\src\GCodeLoader.cpp > CMakeFiles\GCodeVisualizer.dir\src\GCodeLoader.cpp.i
 
-CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.s"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\GCodeLoader.cpp -o CMakeFiles\GCodeVisualizer.dir\GCodeLoader.cpp.s
+CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\src\GCodeLoader.cpp -o CMakeFiles\GCodeVisualizer.dir\src\GCodeLoader.cpp.s
 
-CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
-CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
-CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj: D:/QtProjects/String-Reverse/WorkpieceCalculator.cpp
-CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\WorkpieceCalculator.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\WorkpieceCalculator.cpp.obj -c D:\QtProjects\String-Reverse\WorkpieceCalculator.cpp
+CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
+CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
+CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj: D:/QtProjects/String-Reverse/src/WorkpieceCalculator.cpp
+CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\src\WorkpieceCalculator.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\src\WorkpieceCalculator.cpp.obj -c D:\QtProjects\String-Reverse\src\WorkpieceCalculator.cpp
 
-CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.i"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\WorkpieceCalculator.cpp > CMakeFiles\GCodeVisualizer.dir\WorkpieceCalculator.cpp.i
+CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\src\WorkpieceCalculator.cpp > CMakeFiles\GCodeVisualizer.dir\src\WorkpieceCalculator.cpp.i
 
-CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.s"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\WorkpieceCalculator.cpp -o CMakeFiles\GCodeVisualizer.dir\WorkpieceCalculator.cpp.s
+CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\src\WorkpieceCalculator.cpp -o CMakeFiles\GCodeVisualizer.dir\src\WorkpieceCalculator.cpp.s
 
-CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
-CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
-CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj: D:/QtProjects/String-Reverse/OGLWidget.cpp
-CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\OGLWidget.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\OGLWidget.cpp.obj -c D:\QtProjects\String-Reverse\OGLWidget.cpp
+CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj: CMakeFiles/GCodeVisualizer.dir/flags.make
+CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj: CMakeFiles/GCodeVisualizer.dir/includes_CXX.rsp
+CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj: D:/QtProjects/String-Reverse/src/OGLWidget.cpp
+CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj: CMakeFiles/GCodeVisualizer.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\QtProjects\String-Reverse\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj -MF CMakeFiles\GCodeVisualizer.dir\src\OGLWidget.cpp.obj.d -o CMakeFiles\GCodeVisualizer.dir\src\OGLWidget.cpp.obj -c D:\QtProjects\String-Reverse\src\OGLWidget.cpp
 
-CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.i"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\OGLWidget.cpp > CMakeFiles\GCodeVisualizer.dir\OGLWidget.cpp.i
+CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\QtProjects\String-Reverse\src\OGLWidget.cpp > CMakeFiles\GCodeVisualizer.dir\src\OGLWidget.cpp.i
 
-CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.s"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\OGLWidget.cpp -o CMakeFiles\GCodeVisualizer.dir\OGLWidget.cpp.s
+CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\QtProjects\String-Reverse\src\OGLWidget.cpp -o CMakeFiles\GCodeVisualizer.dir\src\OGLWidget.cpp.s
 
 # Object files for target GCodeVisualizer
 GCodeVisualizer_OBJECTS = \
 "CMakeFiles/GCodeVisualizer.dir/GCodeVisualizer_autogen/mocs_compilation.cpp.obj" \
-"CMakeFiles/GCodeVisualizer.dir/main.cpp.obj" \
-"CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj" \
-"CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj" \
-"CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj" \
-"CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj"
+"CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj" \
+"CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj" \
+"CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj" \
+"CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj" \
+"CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj"
 
 # External object files for target GCodeVisualizer
 GCodeVisualizer_EXTERNAL_OBJECTS =
 
 GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/GCodeVisualizer_autogen/mocs_compilation.cpp.obj
-GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/main.cpp.obj
-GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/MainWindow.cpp.obj
-GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/GCodeLoader.cpp.obj
-GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/WorkpieceCalculator.cpp.obj
-GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/OGLWidget.cpp.obj
+GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/src/main.cpp.obj
+GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/src/MainWindow.cpp.obj
+GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/src/GCodeLoader.cpp.obj
+GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/src/WorkpieceCalculator.cpp.obj
+GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/src/OGLWidget.cpp.obj
 GCodeVisualizer.exe: CMakeFiles/GCodeVisualizer.dir/build.make
 GCodeVisualizer.exe: D:/Qt/6.10.1/mingw_64/lib/libQt6OpenGLWidgets.a
 GCodeVisualizer.exe: D:/Qt/6.10.1/mingw_64/lib/libQt6Widgets.a
